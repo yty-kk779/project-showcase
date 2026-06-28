@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <!-- 搜索栏 -->
+            <div class="search-box">
+                <div>
+                    <input type="text" placeholder="" name="shuru"></input>
+                    <span>
+                    <span></span>
+                    <span></span>
+                    </span>
+                </div>
+            </div>
+            <div class="profile">
+                <!-- 小图标 -->
+                <div class="icon">
+                    <div>
+                        <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <!-- 用户简介 -->
+                <div class="user">
+                    <div>
+                        <img src="./img/头像1.png" alt="">
+                        <div>
+                            <p>Totok Michael</p>
+                            <p>tmichael20@mail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <nav>
+            <!-- 主导航列表 -->
+            <ul class="menu">
+                <!-- 主导航项 -->
+                <li class="nav_item1">
+                    <a href="#">Starchaser</a>
+                    <!-- 子菜单容器 -->
+                    <ul class="submenu">
+                        <li style="--i:0;--j:4"><a href="#">Nebula</a></li>
+                        <li style="--i:1;--j:3"><a href="#">Orbit</a></li>
+                        <li style="--i:2;--j:2"><a href="#">Comet</a></li>
+                        <li style="--i:3;--j:1"><a href="#">Pulsar</a></li>
+                        <li style="--i:4;--j:0"><a href="#">Observatory</a></li>
+                    </ul>
+                </li>
+                <li class="nav_item2">
+                    <a href="#">Mystic</a>
+                    <ul class="submenu">
+                        <li style="--i:0;--j:4"><a href="#">Riddle</a></li>
+                        <li style="--i:1;--j:3"><a href="#">Oracle</a></li>
+                        <li style="--i:2;--j:2"><a href="#">Talisman</a></li>
+                        <li style="--i:3;--j:1"><a href="#">Lore</a></li>
+                        <li style="--i:4;--j:0"><a href="#">Enigma</a></li>
+                    </ul>
+                </li>
+                <li class="nav_item3">
+                    <a href="#">Voyager</a>
+                    <ul class="submenu">
+                        <li style="--i:0;--j:4"><a href="#">Current</a></li>
+                        <li style="--i:1;--j:3"><a href="#">Atlas</a></li>
+                        <li style="--i:2;--j:2"><a href="#">Crossroads</a></li>
+                        <li style="--i:3;--j:1"><a href="#">Harbor</a></li>
+                        <li style="--i:4;--j:0"><a href="#">Expedition</a></li>
+                    </ul>
+                </li>
+                <li class="nav_item4">
+                    <a href="#">Trouvaille</a>
+                    <ul class="submenu">
+                        <li style="--i:0;--j:4"><a href="#">Cache</a></li>
+                        <li style="--i:1;--j:3"><a href="#">Glimmer</a></li>
+                        <li style="--i:2;--j:2"><a href="#">Keepsake</a></li>
+                        <li style="--i:3;--j:1"><a href="#">Windfall</a></li>
+                        <li style="--i:4;--j:0"><a href="#">Serendipity</a></li>
+                    </ul>
+                </li>
+                <li class="nav_item5">
+                    <a href="#">Quantum</a>
+                    <ul class="submenu">
+                        <li style="--i:0;--j:4"><a href="#">Leap</a></li>
+                        <li style="--i:1;--j:3"><a href="#">Fluctuation</a></li>
+                        <li style="--i:2;--j:2"><a href="#">Quark</a></li>
+                        <li style="--i:3;--j:1"><a href="#">Singularity</a></li>
+                        <li style="--i:4;--j:0"><a href="#">Entanglement</a></li>
+                    </ul>
+                </li>
+                <li class="nav_item6">
+                    <a href="#">Komorebi</a>
+                    <ul class="submenu">
+                        <li style="--i:0;--j:4"><a href="#">Canopy</a></li>
+                        <li style="--i:1;--j:3"><a href="#">Dapple</a></li>
+                        <li style="--i:2;--j:2"><a href="#">Glade</a></li>
+                        <li style="--i:3;--j:1"><a href="#">Photosynthesis</a></li>
+                        <li style="--i:4;--j:0"><a href="#">Tranquility</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+        </nav>
+        <section class="section1">
+            <!-- 表单 -->
+            <aside>
+                <div class="page-container">
+                    <div class="content">
+                        <div>BLAXE.</div>
+                        <div>Hello,Guest!</div>
+                        <div>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="signup-page">
+                    <div class="content2">
+                        <form method="post" action="#">
+                            <div>BLAXE<span>.</span></div>
+                            <div>Sign Up</div>
+                            <div class="input-container">
+                                <input type="text" name="text1" list="browsers1" placeholder="" title="请输入有效用户名" required pattern=".{2,}">
+                                <span>Full Name</span>
+                                <!-- <input list="browsers1" id="browsers2"> -->
+                                <datalist id="browsers1">
+                                <option value="Amelia">
+                                <option value="Sophia">
+                                <option value="Evelyn">
+                            </datalist>
+                            </div>
+                            <div class="input-container">
+                                <input type="tel" name="text2" placeholder="" title="请输入有效手机号" required pattern="^1[3-9]\d{9}$">
+                                <span>Phone Number</span>
+                            </div>
+                            <div class="input-container">
+                                <input type="email" name="text3" placeholder="" title="请输入有效邮箱" required pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$">
+                                <span>Email Address</span>
+                            </div>
+                            <div class="input-container">
+                                <input type="password" name="text4" placeholder="" title="请输入有效密码(密码必须包含字母和数字，且长度至少6位)" required pattern="^(?=.*[a-zA-Z])(?=.*\d).{6,}$">
+                                <span>Password</span>
+                            </div>
+                            <div class="input-container">
+                                <select name="text5" placeholder="" title="请在列表中选择地区" required>
+                                    <option value="" disabled selected></option>
+                                    <option value="beijing">北京</option>
+                                    <option value="shanghai">上海</option>
+                                    <option value="guangzhou">广州</option>
+                                    <option value="shenzhen">深圳</option>
+                                    <option value="hangzhou">杭州</option>
+                                    <option value="nanjing">南京</option>
+                                    <option value="chengdu">成都</option>
+                                    <option value="wuhan">武汉</option>
+                                    <option value="xian">西安</option>
+                                    <option value="chongqing">重庆</option>
+                                </select>
+                                <span>Region</span>
+                            </div>
+                            <div>
+                                <label>
+                                    <input type="radio" name="gen"><span>男</span>
+                                </label>
+                                <label>
+                                    <input type="radio" name="gen"><span>女</span>
+                                </label>
+                            </div>
+                            <div>
+                                <label for="checkbox-input">
+                                    <input type="checkbox" id="checkbox-input" name="agree" class="cancelable-radio">
+                                    <span class="checkmark"></span>
+                                    I have read and understood the notes.
+                                </label>
+                            </div>
+                            <div>
+                                <button type="submit" class="btn">REGISTER NOW</button>
+                            </div>
+                        </form>
+                        <div class="half-circle">
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                            <div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-page">
+                    <div>Pork belly letterpress PBUR&B sloow-carb shabby<br> chic mixtape jianbing four dollar toast af roof<br> party batch snackwave bread.</div>
+                </div>
+            </aside>
+            <article>
+                <!-- 左侧部分 -->
+                <div class="con1">
+                    <!-- 段落1标题 -->
+                    <div id="subheading1">浸润书香</div>
+                    <div class="essay">
+                        <div class="part part-one">
+                            <p>我常想读书人是世间幸福人，因为他除了拥有现实的世界之外， 还拥有另一个更为浩瀚也更 为丰富的世界。现实的世界是人人都有的，而后一个世界却为读书人所独有。由此我想，那 些失去或不能阅读的人是多么的不幸，他们的丧失是不可补偿的。世间有诸多的不平等，财 富的不平等，权力的不平等，而阅读能力的拥有或丧失却体现为精神的不平等。</p>
+                        </div>
+                        <div class="part part-two">
+                            <p>一个人的一生，只能经历自己拥有的那一份欣悦，那一份苦难，也许再加上他亲自闻知的 那一些关于自身以外的经历的经验。然而，人们通过阅读，却能进入不同时空的诸多他人的 世界。这样，具有阅读能力的人，无形间获得了超越有限生命的无限可能性。阅读不仅使他 多识了草木虫鱼之名，而且可以上溯远古下及未来，饱览存在的与非存在的奇风异俗。</p>
+                        </div>
+                        <div class="part part-three">
+                            <p>更为重要的是，读书加惠于人们的不仅是知识的增广，而且还在于精神的感化与陶冶。人 们从读书学做人，从那些往哲先贤以及当代才俊的著述中学得他们的人格。人们从<span class="ly">《论语》</span> 中学得智慧的思考，从<span class="sj">《史记》</span>中学得严肃的历史精神，从<span class="zqg">《正气歌》</span>中学得人格的刚烈， 从马克思学得人世的激情，从鲁迅学得批判精神，从托尔斯泰学得道德的执着。歌德的诗句
+                                刻写着睿智的人生，拜伦的诗句呼唤着奋斗的热情。
+                                <span class="prompt" title="一个读书人，一个有机会拥有超乎个人生命体验的幸运人。">&nbsp;一个读书人，一个有机会拥有超乎个人生命体验的幸运人。
+                            </p>
+                        </div>
+                    </div>
+                    <div class="title"><a href="#subheading1" title="点击后跳转至文章顶部">读书人是幸福的人</a></div>
+                    <div class="writer">谢冕</div>
+                </div>
+                <div class="con2">
+                    <img src="img/背景图-水花.jpg" alt="">
+                     <div class="subtitle">INFILTRETE THE SCENT OF BOOKS </div>
+                    <img src="img/背景图2-鞠婧祎（大）.jpg" alt="">
+                </div>
+            </article>
+        </section>
+        <section class="section2">
+            <div style="--i:0">
+                <img src="./img/背景图2-鞠婧祎（大）.jpg" alt="">
+                <img src="./img/背景图2-鞠婧祎（小）.jpg" alt="">
+            </div>
+            <div style="--i:1">
+                 <img src="./img/背景图2-鞠婧祎（大）.jpg" alt="">
+                <img src="./img/背景图2-鞠婧祎（小）.jpg" alt="">
+            </div>
+            <div style="--i:2">
+                 <img src="./img/背景图2-鞠婧祎（大）.jpg" alt="">
+                <img src="./img/背景图2-鞠婧祎（小）.jpg" alt="">
+            </div>
+            <div style="--i:3">
+                 <img src="./img/背景图2-鞠婧祎（大）.jpg" alt="">
+                <img src="./img/背景图2-鞠婧祎（小）.jpg" alt="">
+            </div>
+            <div style="--i:4">
+                 <img src="./img/背景图2-鞠婧祎（大）.jpg" alt="">
+                <img src="./img/背景图2-鞠婧祎（小）.jpg" alt="">
+            </div>
+        </section>
+        <footer>
+            <div class=" heart"></div>
+            <div class="star"><span></span><span></span><span></span><span></span><span></span></div>
+                        <div>2026!新年快乐！</div>
+                        <div class="star"><span></span><span></span><span></span><span></span><span></span></div>
+                        <div class=" heart"></div>
+                        </footer>
+                    </div>
+
+</body>
+
+</html>

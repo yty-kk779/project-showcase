@@ -1,0 +1,199 @@
+    @font-face {
+        font-family: "k1";
+        src: url("./fonts/刻石录钢笔鹤体\(I.PenCrane-B\).ttf") format("truetype");
+        /* format()函数用于指定字体文件的格式 */
+    }
+    
+    @font-face {
+        font-family: "k2";
+        src: url("./fonts/_思源黑体SourceHanSansCN-ExtraLight.otf") format("truetype");
+    }
+    
+    @font-face {
+        font-family: "k3";
+        src: url("./fonts/王汉宗中明体注音.ttf") format("truetype");
+    }
+    
+    @font-face {
+        font-family: "k4";
+        src: url("./fonts/AbrilFatface-Regular.ttf") format("truetype");
+    }
+    
+    @font-face {
+        font-family: "k5";
+        src: url("./fonts/字魂飞天手书.ttf") format("truetype");
+    }
+    
+    .father {
+        width: 794px;
+        height: 1123px;
+        border: 1px solid black;
+        margin: 5% auto;
+        background-color: rgb(249, 248, 248);
+        /* box-shadow: -12px 0 13px 0 rgba(0, 0, 0, 0.2), 12px 0 13px 0 rgba(0, 0, 0, 0.2), 0 -12px 13px 0 rgba(0, 0, 0, 0.2), 0 12px 13px 0 rgba(0, 0, 0, 0.2); */
+        box-shadow: 0px 0px 40px 0px rgba(0, 0, 0, 0.5);
+        position: relative;
+    }
+    
+    img {
+        width: 318px;
+    }
+    
+    .a3 {
+        position: absolute;
+        top: 83px;
+        right: 40px;
+        z-index: 1;
+    }
+    
+    .a4 {
+        position: absolute;
+        top: 544px;
+        right: 40px;
+    }
+    
+    .a {
+        font-size: 48px;
+        font-family: "k1";
+        position: absolute;
+        bottom: 79px;
+        left: 37px;
+    }
+    
+    a:link {
+        text-decoration: none;
+        color: black;
+    }
+    
+    a:visited {
+        text-decoration: none;
+        color: black;
+    }
+    
+    a:hover {
+        text-decoration: none;
+        color: hsl(201, 89%, 69%);
+    }
+    
+    .a2 {
+        font-size: 46px;
+        font-family: "k1";
+        position: absolute;
+        bottom: 26px;
+        right: 176px;
+    }
+    
+    .a,
+    .a2 {
+        text-shadow: 12px 10px 3px rgba(0, 0, 0, 0.4);
+    }
+    
+    .a1 {
+        font-size: 17px;
+        width: 395px;
+        border: 1px solid transparent;
+        position: absolute;
+        top: 271px;
+        left: 23px;
+        font-family: "k2";
+        font-weight: bold;
+    }
+    /* 伪对象选择器 ::first-letter ，第一个字设置样式 */
+    
+    .a1::first-letter {
+        font-size: 43px;
+        font-family: 'k3';
+    }
+    /* 属性选择器 [属性名="属性值"]，对div中的id为a1-1的div设置样式（文章第一段设置样式） */
+    
+    div[id="a1-1"] {
+        padding: 10px;
+        color: rgba(20, 170, 251, 0.921);
+    }
+    
+    .a1-2,
+    .a1-3 {
+        padding: 9px;
+        margin-top: -17px;
+    }
+    
+    .a5 {
+        font-size: 37px;
+        position: absolute;
+        top: 117px;
+        left: 194px;
+        font-family: 'k4';
+        text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.4);
+        width: 281px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        overflow: hidden;
+    }
+    
+    .a6 {
+        font-size: 44px;
+        position: absolute;
+        top: 216px;
+        left: 164px;
+        font-family: 'k5';
+    }
+    
+    .c1,
+    .c2,
+    .c3 {
+        color: hsl(201, 89%, 69%);
+        margin-left: 28px;
+        text-shadow: 1px 0px 1px black, -1px 0px 1px black, 0px 1px 1px black, 0px -1px 1px black;
+    }
+    
+    .c1::before {
+        content: "";
+        background-image: url(./img/《论语》.png);
+        background-size: cover;
+        width: 27px;
+        height: 31px;
+        position: absolute;
+        bottom: 165spx;
+        left: 183px;
+    }
+    
+    .c2::before {
+        content: "";
+        background-image: url(./img/《史记》.png);
+        background-size: cover;
+        width: 27px;
+        height: 31px;
+        position: absolute;
+        bottom: 119px;
+        left: 81px;
+    }
+    
+    .c3::before {
+        content: "";
+        background-image: url(./img/《正气歌》.png);
+        background-size: cover;
+        width: 27px;
+        height: 31px;
+        position: absolute;
+        bottom: 93px;
+        left: 12px;
+    }
+    
+    .c4 {
+        display: inline-block;
+        width: 0px;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        overflow: hidden;
+    }
+    
+    .a1-3::after {
+        content: "";
+        background-image: url(./img/背景图2-鞠婧祎（小）.jpg);
+        background-size: cover;
+        width: 64px;
+        height: 65px;
+        position: absolute;
+        bottom: -32px;
+        right: 30px;
+    }

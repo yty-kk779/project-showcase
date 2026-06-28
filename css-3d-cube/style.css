@@ -1,0 +1,1819 @@
+body {
+    background-image: radial-gradient(rgb(255, 255, 255), #c0dff7, #c0dff7);
+    height: 100vh;
+    /* 视距，增加盒子立体感 */
+    perspective: 1000px;
+}
+
+.box {
+    width: 160px;
+    height: 160px;
+    margin: auto;
+    /* border: 1px solid black; */
+    position: relative;
+    top: 360px;
+    transform-style: preserve-3d;
+    /* transform: rotateX(-28deg) rotateY(190deg); */
+    /* linnear 匀速运动 infinite 循环(无限次) */
+    animation: rotate 5s linear infinite;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+    }
+    100% {
+        transform: rotateX(360deg) rotateY(360deg) rotateZ(360deg);
+        /* transform: rotateY(360deg) rotateX(360deg); */
+    }
+}
+
+
+/* .box:hover {
+    transform: rotateX(360deg) rotateY(360deg);
+} */
+
+.box div {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: all 1s ease-in-out;
+}
+
+
+/* 1 前*/
+
+.box div:nth-of-type(1) {
+    background-color: #d0f5ff;
+    transform: translateZ(80px);
+    /* z-index: 1; */
+}
+
+.box:hover div:nth-of-type(1) {
+    transform: translateZ(250px);
+}
+
+.box div:nth-of-type(1)>span {
+    position: absolute;
+    top: 64px;
+    left: 64px;
+    width: 30px;
+    height: 30px;
+    background-color: #ffe0e0;
+    transform: rotate(45deg);
+}
+
+.box div:nth-of-type(1)>span::before {
+    content: '';
+    width: 15px;
+    height: 30px;
+    border-radius: 30px 0 0 30px;
+    background-color: #ffe0e0;
+    position: absolute;
+    left: -14px;
+}
+
+.box div:nth-of-type(1)>span::after {
+    content: '';
+    width: 30px;
+    height: 15px;
+    border-radius: 30px 30px 0 0;
+    background-color: #ffe0e0;
+    position: absolute;
+    top: -14px;
+}
+
+
+/* 2 表情包 1  右 */
+
+.box div:nth-of-type(2) {
+    background-color: white;
+    transform: translateX(80px) rotateY(90deg);
+    /* z-index: 1; */
+}
+
+.box:hover div:nth-of-type(2) {
+    transform: translateX(80px) rotateY(90deg) translateZ(200px);
+}
+
+
+/* 脸 */
+
+.box div:nth-of-type(2)>span:nth-of-type(1) {
+    position: absolute;
+    top: 20px;
+    left: 18px;
+    width: 39px;
+    height: 37px;
+    background-color: rgb(214, 93, 93);
+    border-radius: 50%;
+    z-index: 2;
+    box-shadow: 0px 0px 20px rgba(254, 139, 139, 0.71);
+}
+
+
+/* 眼睛 */
+
+.box div:nth-of-type(2)>span:nth-of-type(1)>span:nth-of-type(1) {
+    width: 4px;
+    height: 5px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    position: absolute;
+    top: 13px;
+    left: 11px;
+    z-index: 2;
+}
+
+.box div:nth-of-type(2)>span:nth-of-type(1)>span:nth-of-type(1)::after {
+    content: '';
+    width: 4px;
+    height: 5px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    left: 13px;
+}
+
+
+/* 腮红 */
+
+.box div:nth-of-type(2)>span:nth-of-type(1)>span:nth-of-type(2) {
+    width: 6px;
+    height: 6px;
+    background-color: rgba(188, 34, 34, 0.944);
+    border-radius: 50%;
+    position: absolute;
+    top: 15px;
+    left: 7px;
+    z-index: 1;
+}
+
+.box div:nth-of-type(2)>span:nth-of-type(1)>span:nth-of-type(2)::after {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background-color: rgba(188, 34, 34, 0.944);
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    left: 19px;
+}
+
+
+/* 嘴 */
+
+.box div:nth-of-type(2)>span:nth-of-type(1)>span:nth-of-type(3) {
+    width: 4px;
+    height: 2px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    position: absolute;
+    top: 18px;
+    left: 17px;
+    z-index: 1;
+}
+
+
+/* 白点 */
+
+.box div:nth-of-type(2)>span:nth-of-type(1)>span:nth-of-type(4) {
+    width: 7px;
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    position: absolute;
+    top: 5px;
+    left: 24px;
+    z-index: 1;
+}
+
+
+/* 2 表情包 2  */
+
+
+/* 脸 */
+
+.box div:nth-of-type(2)>span:nth-of-type(2) {
+    position: absolute;
+    top: 103px;
+    left: 101px;
+    width: 39px;
+    height: 37px;
+    background-color: rgb(214, 93, 93);
+    border-radius: 50%;
+    z-index: 2;
+    box-shadow: 0px 0px 20px rgba(254, 139, 139, 0.71);
+}
+
+
+/* 眼睛 */
+
+.box div:nth-of-type(2)>span:nth-of-type(2)>span:nth-of-type(1) {
+    width: 3px;
+    height: 3px;
+    border-radius: 60px 0 0 0;
+    position: absolute;
+    top: 14px;
+    left: 7px;
+    border: 2px solid;
+    border-color: transparent black black transparent;
+    z-index: 2;
+    transform: rotate(-48deg);
+}
+
+.box div:nth-of-type(2)>span:nth-of-type(2)>span:nth-of-type(1)::after {
+    content: '';
+    width: 3px;
+    height: 3px;
+    border-radius: 60px 0 0 0;
+    position: absolute;
+    top: 11px;
+    left: 10px;
+    border: 2px solid;
+    border-color: transparent black black transparent;
+    z-index: 2;
+    transform: rotate(-182deg);
+}
+
+
+/* 腮红 */
+
+.box div:nth-of-type(2)>span:nth-of-type(2)>span:nth-of-type(2) {
+    width: 7px;
+    height: 7px;
+    background-color: rgba(188, 34, 34, 0.944);
+    border-radius: 50%;
+    position: absolute;
+    top: 18px;
+    left: 3px;
+    z-index: 1;
+}
+
+.box div:nth-of-type(2)>span:nth-of-type(2)>span:nth-of-type(2)::after {
+    content: '';
+    width: 7px;
+    height: 7px;
+    background-color: rgba(188, 34, 34, 0.944);
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    left: 26px;
+}
+
+
+/* 嘴 */
+
+.box div:nth-of-type(2)>span:nth-of-type(2)>span:nth-of-type(3) {
+    width: 3px;
+    height: 4px;
+    border-radius: 0 0 5px 5px;
+    border: 2px solid rgb(0, 0, 0);
+    border-top: transparent;
+    position: absolute;
+    top: 21px;
+    left: 16px;
+    z-index: 1;
+}
+
+
+/* 白点 */
+
+.box div:nth-of-type(2)>span:nth-of-type(2)>span:nth-of-type(4) {
+    width: 8px;
+    height: 7px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    position: absolute;
+    top: 4px;
+    left: 24px;
+    z-index: 1;
+}
+
+
+/* 3 樱花  上*/
+
+.box div:nth-of-type(3) {
+    /* background-color: #ffe7fd; */
+    background-color: blaCK;
+    transform: translateY(-80px) rotateX(90deg);
+}
+
+.box:hover div:nth-of-type(3) {
+    transform: translateY(-80px) rotateX(90deg) translateZ(200px);
+}
+
+.box div:nth-of-type(3)>span>span {
+    position: absolute;
+    top: 18px;
+    left: 26px;
+    width: 0px;
+    height: 11px;
+    border: 7px solid;
+    border-radius: 50%;
+    border-color: transparent #ffc9fb #ffc9fb #ffc9fb;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(1)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(1)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(1)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(1)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(2)>span {
+    position: absolute;
+    top: 97px;
+    left: 119px;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(2)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(2)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(2)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(2)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(3)>span {
+    position: absolute;
+    top: 57px;
+    left: 72px;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(3)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(3)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(3)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(3)>span:nth-of-type(3)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+
+/* 4  下*/
+
+.box div:nth-of-type(4) {
+    background-color: rgb(202, 255, 191);
+    transform: translateY(80px) rotateX(90deg);
+}
+
+.box:hover div:nth-of-type(4) {
+    transform: translateY(80px) rotateX(90deg) translateZ(-200px);
+}
+
+.box div:nth-of-type(4)>span>span {
+    position: absolute;
+    top: 17px;
+    left: 28px;
+    width: 0px;
+    height: 0px;
+    border: solid;
+    border-width: 0px 15px 25px 15px;
+    border-color: transparent transparent rgb(251, 255, 134) transparent;
+    /* border-color: rgb(129, 90, 96) rgb(90, 34, 146) pink rgb(45, 165, 45); */
+}
+
+.box div:nth-of-type(4)>span>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(2)>span {
+    position: absolute;
+    top: 101px;
+    left: 104px;
+    width: 0px;
+    height: 0px;
+    border: solid;
+    border-width: 0px 15px 25px 15px;
+    border-color: transparent transparent rgb(251, 255, 134) transparent;
+    /* border-color: rgb(129, 90, 96) rgb(90, 34, 146) pink rgb(45, 165, 45); */
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(2)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(2)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(2)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(2)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(3)>span {
+    position: absolute;
+    top: 17px;
+    left: 104px;
+    width: 0px;
+    height: 0px;
+    border: solid;
+    border-width: 0px 15px 25px 15px;
+    border-color: transparent transparent rgb(251, 255, 134) transparent;
+    /* border-color: rgb(129, 90, 96) rgb(90, 34, 146) pink rgb(45, 165, 45); */
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(3)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(3)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(3)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(3)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(4)>span {
+    position: absolute;
+    top: 101px;
+    left: 28px;
+    width: 0px;
+    height: 0px;
+    border: solid;
+    border-width: 0px 15px 25px 15px;
+    border-color: transparent transparent rgb(251, 255, 134) transparent;
+    /* border-color: rgb(129, 90, 96) rgb(90, 34, 146) pink rgb(45, 165, 45); */
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(4)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(4)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(4)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(4)>span:nth-of-type(4)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+
+/* 5 月亮  左*/
+
+.box div:nth-of-type(5) {
+    /* background-color: #ffefef; */
+    background-color: #e1eafe;
+    transform: translateX(-80px) rotateY(90deg);
+}
+
+.box:hover div:nth-of-type(5) {
+    transform: translateX(80px) rotateY(90deg) translateZ(-350px);
+}
+
+.box div:nth-of-type(5)>span {
+    position: absolute;
+    top: 21px;
+    left: 20px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    box-shadow: -8px -7px 0px #fcffbc inset;
+}
+
+.box div:nth-of-type(5)>span:nth-of-type(2) {
+    position: absolute;
+    top: 21px;
+    left: 100px;
+}
+
+.box div:nth-of-type(5)>span:nth-of-type(3) {
+    position: absolute;
+    top: 108px;
+    left: 23px;
+}
+
+.box div:nth-of-type(5)>span:nth-of-type(4) {
+    position: absolute;
+    top: 64px;
+    left: 60px;
+}
+
+.box div:nth-of-type(5)>span:nth-of-type(5) {
+    position: absolute;
+    top: 108px;
+    left: 100px;
+}
+
+
+/* 6 鸡蛋 */
+
+.box div:nth-of-type(6) {
+    /* background-color: #f4f2ff; */
+    /* background-color: #ebebeb; */
+    background-color: #dde6ef;
+    transform: translateZ(-80px);
+}
+
+.box:hover div:nth-of-type(6) {
+    transform: translateZ(-250px);
+}
+
+.box div:nth-of-type(6)>span {
+    position: absolute;
+    top: 21px;
+    left: 42px;
+    width: 20px;
+    height: 30px;
+    border-radius: 50px/100px 100px 50px 50px;
+    background-color: #bfebff;
+}
+
+.box div:nth-of-type(6)>span:nth-of-type(2) {
+    position: absolute;
+    top: 21px;
+    left: 94px;
+}
+
+.box div:nth-of-type(6)>span:nth-of-type(3) {
+    position: absolute;
+    top: 108px;
+    left: 42px;
+}
+
+.box div:nth-of-type(6)>span:nth-of-type(4) {
+    position: absolute;
+    top: 65px;
+    left: 42px;
+}
+
+.box div:nth-of-type(6)>span:nth-of-type(5) {
+    position: absolute;
+    top: 65px;
+    left: 94px;
+}
+
+.box div:nth-of-type(6)>span:nth-of-type(6) {
+    position: absolute;
+    top: 108px;
+    left: 94px;
+}
+
+
+/*  */
+
+
+/* 7 前*/
+
+.box div:nth-of-type(7) {
+    background-color: #d0f5ff;
+    transform: translateZ(80px);
+    /* z-index: 1; */
+}
+
+.box:hover div:nth-of-type(7) {
+    transform: translateZ(90px);
+}
+
+.box div:nth-of-type(7)>span {
+    position: absolute;
+    top: 64px;
+    left: 64px;
+    width: 30px;
+    height: 30px;
+    background-color: #ffe0e0;
+    transform: rotate(45deg);
+}
+
+.box div:nth-of-type(7)>span::before {
+    content: '';
+    width: 15px;
+    height: 30px;
+    border-radius: 30px 0 0 30px;
+    background-color: #ffe0e0;
+    position: absolute;
+    left: -14px;
+}
+
+.box div:nth-of-type(7)>span::after {
+    content: '';
+    width: 30px;
+    height: 15px;
+    border-radius: 30px 30px 0 0;
+    background-color: #ffe0e0;
+    position: absolute;
+    top: -14px;
+}
+
+
+/* 8 表情包 1  右 */
+
+.box div:nth-of-type(8) {
+    background-color: white;
+    transform: translateX(80px) rotateY(90deg);
+    /* z-index: 1; */
+}
+
+.box:hover div:nth-of-type(8) {
+    transform: translateX(80px) rotateY(90deg) translateZ(10px);
+}
+
+
+/* 脸 */
+
+.box div:nth-of-type(8)>span:nth-of-type(1) {
+    position: absolute;
+    top: 20px;
+    left: 18px;
+    width: 39px;
+    height: 37px;
+    background-color: rgb(214, 93, 93);
+    border-radius: 50%;
+    z-index: 2;
+    box-shadow: 0px 0px 20px rgba(254, 139, 139, 0.71);
+}
+
+
+/* 眼睛 */
+
+.box div:nth-of-type(8)>span:nth-of-type(1)>span:nth-of-type(1) {
+    width: 4px;
+    height: 5px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    position: absolute;
+    top: 13px;
+    left: 11px;
+    z-index: 2;
+}
+
+.box div:nth-of-type(8)>span:nth-of-type(1)>span:nth-of-type(1)::after {
+    content: '';
+    width: 4px;
+    height: 5px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    left: 13px;
+}
+
+
+/* 腮红 */
+
+.box div:nth-of-type(8)>span:nth-of-type(1)>span:nth-of-type(2) {
+    width: 6px;
+    height: 6px;
+    background-color: rgba(188, 34, 34, 0.944);
+    border-radius: 50%;
+    position: absolute;
+    top: 15px;
+    left: 7px;
+    z-index: 1;
+}
+
+.box div:nth-of-type(8)>span:nth-of-type(1)>span:nth-of-type(2)::after {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background-color: rgba(188, 34, 34, 0.944);
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    left: 19px;
+}
+
+
+/* 嘴 */
+
+.box div:nth-of-type(8)>span:nth-of-type(1)>span:nth-of-type(3) {
+    width: 4px;
+    height: 2px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    position: absolute;
+    top: 18px;
+    left: 17px;
+    z-index: 1;
+}
+
+
+/* 白点 */
+
+.box div:nth-of-type(8)>span:nth-of-type(1)>span:nth-of-type(4) {
+    width: 7px;
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    position: absolute;
+    top: 5px;
+    left: 24px;
+    z-index: 1;
+}
+
+
+/* 8 表情包 2  */
+
+
+/* 脸 */
+
+.box div:nth-of-type(8)>span:nth-of-type(2) {
+    position: absolute;
+    top: 103px;
+    left: 101px;
+    width: 39px;
+    height: 37px;
+    background-color: rgb(214, 93, 93);
+    border-radius: 50%;
+    z-index: 2;
+    box-shadow: 0px 0px 20px rgba(254, 139, 139, 0.71);
+}
+
+
+/* 眼睛 */
+
+.box div:nth-of-type(8)>span:nth-of-type(2)>span:nth-of-type(1) {
+    width: 3px;
+    height: 3px;
+    border-radius: 60px 0 0 0;
+    position: absolute;
+    top: 14px;
+    left: 7px;
+    border: 2px solid;
+    border-color: transparent black black transparent;
+    z-index: 2;
+    transform: rotate(-48deg);
+}
+
+.box div:nth-of-type(8)>span:nth-of-type(2)>span:nth-of-type(1)::after {
+    content: '';
+    width: 3px;
+    height: 3px;
+    border-radius: 60px 0 0 0;
+    position: absolute;
+    top: 11px;
+    left: 10px;
+    border: 2px solid;
+    border-color: transparent black black transparent;
+    z-index: 2;
+    transform: rotate(-182deg);
+}
+
+
+/* 腮红 */
+
+.box div:nth-of-type(8)>span:nth-of-type(2)>span:nth-of-type(2) {
+    width: 7px;
+    height: 7px;
+    background-color: rgba(188, 34, 34, 0.944);
+    border-radius: 50%;
+    position: absolute;
+    top: 18px;
+    left: 3px;
+    z-index: 1;
+}
+
+.box div:nth-of-type(8)>span:nth-of-type(2)>span:nth-of-type(2)::after {
+    content: '';
+    width: 7px;
+    height: 7px;
+    background-color: rgba(188, 34, 34, 0.944);
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    left: 26px;
+}
+
+
+/* 嘴 */
+
+.box div:nth-of-type(8)>span:nth-of-type(2)>span:nth-of-type(3) {
+    width: 3px;
+    height: 4px;
+    border-radius: 0 0 5px 5px;
+    border: 2px solid rgb(0, 0, 0);
+    border-top: transparent;
+    position: absolute;
+    top: 21px;
+    left: 16px;
+    z-index: 1;
+}
+
+
+/* 白点 */
+
+.box div:nth-of-type(8)>span:nth-of-type(2)>span:nth-of-type(4) {
+    width: 8px;
+    height: 7px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    position: absolute;
+    top: 4px;
+    left: 24px;
+    z-index: 1;
+}
+
+
+/* 9 樱花  上*/
+
+.box div:nth-of-type(9) {
+    /* background-color: #ffe7fd; */
+    background-color: blaCK;
+    transform: translateY(-80px) rotateX(90deg);
+}
+
+.box:hover div:nth-of-type(9) {
+    transform: translateY(-80px) rotateX(90deg) translateZ(10px);
+}
+
+.box div:nth-of-type(9)>span>span {
+    position: absolute;
+    top: 18px;
+    left: 26px;
+    width: 0px;
+    height: 11px;
+    border: 7px solid;
+    border-radius: 50%;
+    border-color: transparent #ffc9fb #ffc9fb #ffc9fb;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(1)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(1)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(1)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(1)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(2)>span {
+    position: absolute;
+    top: 97px;
+    left: 119px;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(2)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(2)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(2)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(2)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(3)>span {
+    position: absolute;
+    top: 57px;
+    left: 72px;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(3)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(3)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(3)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(9)>span:nth-of-type(3)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+
+/* 10  下*/
+
+.box div:nth-of-type(10) {
+    background-color: rgb(202, 255, 191);
+    transform: translateY(80px) rotateX(90deg);
+}
+
+.box:hover div:nth-of-type(10) {
+    transform: translateY(80px) rotateX(90deg) translateZ(-10px);
+}
+
+.box div:nth-of-type(10)>span>span {
+    position: absolute;
+    top: 17px;
+    left: 28px;
+    width: 0px;
+    height: 0px;
+    border: solid;
+    border-width: 0px 15px 25px 15px;
+    border-color: transparent transparent rgb(251, 255, 134) transparent;
+    /* border-color: rgb(129, 90, 96) rgb(90, 34, 146) pink rgb(45, 165, 45); */
+}
+
+.box div:nth-of-type(10)>span>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(2)>span {
+    position: absolute;
+    top: 101px;
+    left: 104px;
+    width: 0px;
+    height: 0px;
+    border: solid;
+    border-width: 0px 15px 25px 15px;
+    border-color: transparent transparent rgb(251, 255, 134) transparent;
+    /* border-color: rgb(129, 90, 96) rgb(90, 34, 146) pink rgb(45, 165, 45); */
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(2)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(2)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(2)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(2)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(3)>span {
+    position: absolute;
+    top: 17px;
+    left: 104px;
+    width: 0px;
+    height: 0px;
+    border: solid;
+    border-width: 0px 15px 25px 15px;
+    border-color: transparent transparent rgb(251, 255, 134) transparent;
+    /* border-color: rgb(129, 90, 96) rgb(90, 34, 146) pink rgb(45, 165, 45); */
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(3)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(3)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(3)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(3)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(4)>span {
+    position: absolute;
+    top: 101px;
+    left: 28px;
+    width: 0px;
+    height: 0px;
+    border: solid;
+    border-width: 0px 15px 25px 15px;
+    border-color: transparent transparent rgb(251, 255, 134) transparent;
+    /* border-color: rgb(129, 90, 96) rgb(90, 34, 146) pink rgb(45, 165, 45); */
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(4)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(4)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(4)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(10)>span:nth-of-type(4)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+
+/* 11 月亮  左*/
+
+.box div:nth-of-type(11) {
+    /* background-color: #ffefef; */
+    background-color: #e1eafe;
+    transform: translateX(-80px) rotateY(90deg);
+}
+
+.box:hover div:nth-of-type(11) {
+    transform: translateX(-80px) rotateY(90deg) translateZ(-10px);
+}
+
+.box div:nth-of-type(11)>span {
+    position: absolute;
+    top: 21px;
+    left: 20px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    box-shadow: -8px -7px 0px #fcffbc inset;
+}
+
+.box div:nth-of-type(11)>span:nth-of-type(2) {
+    position: absolute;
+    top: 21px;
+    left: 100px;
+}
+
+.box div:nth-of-type(11)>span:nth-of-type(3) {
+    position: absolute;
+    top: 108px;
+    left: 23px;
+}
+
+.box div:nth-of-type(11)>span:nth-of-type(4) {
+    position: absolute;
+    top: 64px;
+    left: 60px;
+}
+
+.box div:nth-of-type(11)>span:nth-of-type(5) {
+    position: absolute;
+    top: 108px;
+    left: 100px;
+}
+
+
+/* 12 鸡蛋 */
+
+.box div:nth-of-type(12) {
+    /* background-color: #f4f2ff; */
+    /* background-color: #ebebeb; */
+    background-color: #dde6ef;
+    transform: translateZ(-80px);
+}
+
+.box:hover div:nth-of-type(12) {
+    transform: translateZ(-90px);
+}
+
+.box div:nth-of-type(12)>span {
+    position: absolute;
+    top: 21px;
+    left: 42px;
+    width: 20px;
+    height: 30px;
+    border-radius: 50px/100px 100px 50px 50px;
+    background-color: #bfebff;
+}
+
+.box div:nth-of-type(12)>span:nth-of-type(2) {
+    position: absolute;
+    top: 21px;
+    left: 94px;
+}
+
+.box div:nth-of-type(12)>span:nth-of-type(3) {
+    position: absolute;
+    top: 108px;
+    left: 42px;
+}
+
+.box div:nth-of-type(12)>span:nth-of-type(4) {
+    position: absolute;
+    top: 65px;
+    left: 42px;
+}
+
+.box div:nth-of-type(12)>span:nth-of-type(5) {
+    position: absolute;
+    top: 65px;
+    left: 94px;
+}
+
+.box div:nth-of-type(12)>span:nth-of-type(6) {
+    position: absolute;
+    top: 108px;
+    left: 94px;
+}
+
+
+/*  */
+
+
+/* 13(1) 前*/
+
+.box div:nth-of-type(13) {
+    background-color: #d0f5ff;
+    transform: translateZ(80px);
+    /* z-index: 1; */
+}
+
+.box:hover div:nth-of-type(13) {
+    transform: translateZ(165px);
+    background-color: transparent;
+}
+
+.box div:nth-of-type(13)>span {
+    position: absolute;
+    top: 64px;
+    left: 64px;
+    width: 30px;
+    height: 30px;
+    background-color: #ffe0e0;
+    transform: rotate(45deg);
+}
+
+.box div:nth-of-type(13)>span::before {
+    content: '';
+    width: 15px;
+    height: 30px;
+    border-radius: 30px 0 0 30px;
+    background-color: #ffe0e0;
+    position: absolute;
+    left: -14px;
+}
+
+.box div:nth-of-type(13)>span::after {
+    content: '';
+    width: 30px;
+    height: 15px;
+    border-radius: 30px 30px 0 0;
+    background-color: #ffe0e0;
+    position: absolute;
+    top: -14px;
+}
+
+
+/* 14(2) 表情包 1  右 */
+
+.box div:nth-of-type(14) {
+    background-color: white;
+    transform: translateX(80px) rotateY(90deg);
+    /* z-index: 1; */
+}
+
+.box:hover div:nth-of-type(14) {
+    transform: translateX(80px) rotateY(90deg) translateZ(100px);
+    background-color: transparent;
+}
+
+
+/* 脸 */
+
+.box div:nth-of-type(14)>span:nth-of-type(1) {
+    position: absolute;
+    top: 20px;
+    left: 18px;
+    width: 39px;
+    height: 37px;
+    background-color: rgb(214, 93, 93);
+    border-radius: 50%;
+    z-index: 2;
+    box-shadow: 0px 0px 20px rgba(254, 139, 139, 0.71);
+}
+
+
+/* 眼睛 */
+
+.box div:nth-of-type(14)>span:nth-of-type(1)>span:nth-of-type(1) {
+    width: 4px;
+    height: 5px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    position: absolute;
+    top: 13px;
+    left: 11px;
+    z-index: 2;
+}
+
+.box div:nth-of-type(14)>span:nth-of-type(1)>span:nth-of-type(1)::after {
+    content: '';
+    width: 4px;
+    height: 5px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    left: 13px;
+}
+
+
+/* 腮红 */
+
+.box div:nth-of-type(14)>span:nth-of-type(1)>span:nth-of-type(2) {
+    width: 6px;
+    height: 6px;
+    background-color: rgba(188, 34, 34, 0.944);
+    border-radius: 50%;
+    position: absolute;
+    top: 15px;
+    left: 7px;
+    z-index: 1;
+}
+
+.box div:nth-of-type(14)>span:nth-of-type(1)>span:nth-of-type(2)::after {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background-color: rgba(188, 34, 34, 0.944);
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    left: 19px;
+}
+
+
+/* 嘴 */
+
+.box div:nth-of-type(14)>span:nth-of-type(1)>span:nth-of-type(3) {
+    width: 4px;
+    height: 2px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    position: absolute;
+    top: 18px;
+    left: 17px;
+    z-index: 1;
+}
+
+
+/* 白点 */
+
+.box div:nth-of-type(14)>span:nth-of-type(1)>span:nth-of-type(4) {
+    width: 7px;
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    position: absolute;
+    top: 5px;
+    left: 24px;
+    z-index: 1;
+}
+
+
+/* 2 表情包 2  */
+
+
+/* 脸 */
+
+.box div:nth-of-type(14)>span:nth-of-type(2) {
+    position: absolute;
+    top: 103px;
+    left: 101px;
+    width: 39px;
+    height: 37px;
+    background-color: rgb(214, 93, 93);
+    border-radius: 50%;
+    z-index: 2;
+    box-shadow: 0px 0px 20px rgba(254, 139, 139, 0.71);
+}
+
+
+/* 眼睛 */
+
+.box div:nth-of-type(14)>span:nth-of-type(2)>span:nth-of-type(1) {
+    width: 3px;
+    height: 3px;
+    border-radius: 60px 0 0 0;
+    position: absolute;
+    top: 14px;
+    left: 7px;
+    border: 2px solid;
+    border-color: transparent black black transparent;
+    z-index: 2;
+    transform: rotate(-48deg);
+}
+
+.box div:nth-of-type(14)>span:nth-of-type(2)>span:nth-of-type(1)::after {
+    content: '';
+    width: 3px;
+    height: 3px;
+    border-radius: 60px 0 0 0;
+    position: absolute;
+    top: 11px;
+    left: 10px;
+    border: 2px solid;
+    border-color: transparent black black transparent;
+    z-index: 2;
+    transform: rotate(-182deg);
+}
+
+
+/* 腮红 */
+
+.box div:nth-of-type(14)>span:nth-of-type(2)>span:nth-of-type(2) {
+    width: 7px;
+    height: 7px;
+    background-color: rgba(188, 34, 34, 0.944);
+    border-radius: 50%;
+    position: absolute;
+    top: 18px;
+    left: 3px;
+    z-index: 1;
+}
+
+.box div:nth-of-type(14)>span:nth-of-type(2)>span:nth-of-type(2)::after {
+    content: '';
+    width: 7px;
+    height: 7px;
+    background-color: rgba(188, 34, 34, 0.944);
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    left: 26px;
+}
+
+
+/* 嘴 */
+
+.box div:nth-of-type(14)>span:nth-of-type(2)>span:nth-of-type(3) {
+    width: 3px;
+    height: 4px;
+    border-radius: 0 0 5px 5px;
+    border: 2px solid rgb(0, 0, 0);
+    border-top: transparent;
+    position: absolute;
+    top: 21px;
+    left: 16px;
+    z-index: 1;
+}
+
+
+/* 白点 */
+
+.box div:nth-of-type(14)>span:nth-of-type(2)>span:nth-of-type(4) {
+    width: 8px;
+    height: 7px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    position: absolute;
+    top: 4px;
+    left: 24px;
+    z-index: 1;
+}
+
+
+/* 15(3) 樱花  上*/
+
+.box div:nth-of-type(15) {
+    /* background-color: #ffe7fd; */
+    background-color: blaCK;
+    transform: translateY(-80px) rotateX(90deg);
+}
+
+.box:hover div:nth-of-type(15) {
+    transform: translateY(-80px) rotateX(90deg) translateZ(100px);
+    background-color: transparent;
+}
+
+.box div:nth-of-type(15)>span>span {
+    position: absolute;
+    top: 18px;
+    left: 26px;
+    width: 0px;
+    height: 11px;
+    border: 7px solid;
+    border-radius: 50%;
+    border-color: transparent #ffc9fb #ffc9fb #ffc9fb;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(1)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(1)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(1)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(1)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(2)>span {
+    position: absolute;
+    top: 97px;
+    left: 119px;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(2)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(2)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(2)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(2)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(3)>span {
+    position: absolute;
+    top: 57px;
+    left: 72px;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(3)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(3)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(3)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(15)>span:nth-of-type(3)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+
+/* 16 (4)  下*/
+
+.box div:nth-of-type(16) {
+    background-color: rgb(202, 255, 191);
+    transform: translateY(80px) rotateX(90deg);
+}
+
+.box:hover div:nth-of-type(16) {
+    transform: translateY(80px) rotateX(90deg) translateZ(-100px);
+    background-color: transparent;
+}
+
+.box div:nth-of-type(16)>span>span {
+    position: absolute;
+    top: 17px;
+    left: 28px;
+    width: 0px;
+    height: 0px;
+    border: solid;
+    border-width: 0px 15px 25px 15px;
+    border-color: transparent transparent rgb(251, 255, 134) transparent;
+    /* border-color: rgb(129, 90, 96) rgb(90, 34, 146) pink rgb(45, 165, 45); */
+}
+
+.box div:nth-of-type(16)>span>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(2)>span {
+    position: absolute;
+    top: 101px;
+    left: 104px;
+    width: 0px;
+    height: 0px;
+    border: solid;
+    border-width: 0px 15px 25px 15px;
+    border-color: transparent transparent rgb(251, 255, 134) transparent;
+    /* border-color: rgb(129, 90, 96) rgb(90, 34, 146) pink rgb(45, 165, 45); */
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(2)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(2)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(2)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(2)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(3)>span {
+    position: absolute;
+    top: 17px;
+    left: 104px;
+    width: 0px;
+    height: 0px;
+    border: solid;
+    border-width: 0px 15px 25px 15px;
+    border-color: transparent transparent rgb(251, 255, 134) transparent;
+    /* border-color: rgb(129, 90, 96) rgb(90, 34, 146) pink rgb(45, 165, 45); */
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(3)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(3)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(3)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(3)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(4)>span {
+    position: absolute;
+    top: 101px;
+    left: 28px;
+    width: 0px;
+    height: 0px;
+    border: solid;
+    border-width: 0px 15px 25px 15px;
+    border-color: transparent transparent rgb(251, 255, 134) transparent;
+    /* border-color: rgb(129, 90, 96) rgb(90, 34, 146) pink rgb(45, 165, 45); */
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(4)>span:nth-of-type(2) {
+    transform: rotate(72deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(4)>span:nth-of-type(3) {
+    transform: rotate(144deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(4)>span:nth-of-type(4) {
+    transform: rotate(216deg);
+    transform-origin: 50% 100%;
+}
+
+.box div:nth-of-type(16)>span:nth-of-type(4)>span:nth-of-type(5) {
+    transform: rotate(288deg);
+    transform-origin: 50% 100%;
+}
+
+
+/* 17(5) 月亮  左*/
+
+.box div:nth-of-type(17) {
+    /* background-color: #ffefef; */
+    background-color: #e1eafe;
+    transform: translateX(-80px) rotateY(90deg);
+}
+
+.box:hover div:nth-of-type(17) {
+    transform: translateX(80px) rotateY(90deg) translateZ(-270px);
+    background-color: transparent;
+}
+
+.box div:nth-of-type(17)>span {
+    position: absolute;
+    top: 21px;
+    left: 20px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    box-shadow: -8px -7px 0px #fcffbc inset;
+}
+
+.box div:nth-of-type(17)>span:nth-of-type(2) {
+    position: absolute;
+    top: 21px;
+    left: 100px;
+}
+
+.box div:nth-of-type(17)>span:nth-of-type(3) {
+    position: absolute;
+    top: 108px;
+    left: 23px;
+}
+
+.box div:nth-of-type(17)>span:nth-of-type(4) {
+    position: absolute;
+    top: 64px;
+    left: 60px;
+}
+
+.box div:nth-of-type(17)>span:nth-of-type(5) {
+    position: absolute;
+    top: 108px;
+    left: 100px;
+}
+
+
+/* 18(6) 鸡蛋 */
+
+.box div:nth-of-type(18) {
+    /* background-color: #f4f2ff; */
+    /* background-color: #ebebeb; */
+    background-color: #dde6ef;
+    transform: translateZ(-80px);
+}
+
+.box:hover div:nth-of-type(18) {
+    transform: translateZ(-165px);
+    background-color: transparent;
+}
+
+.box div:nth-of-type(18)>span {
+    position: absolute;
+    top: 21px;
+    left: 42px;
+    width: 20px;
+    height: 30px;
+    border-radius: 50px/100px 100px 50px 50px;
+    background-color: #bfebff;
+}
+
+.box div:nth-of-type(18)>span:nth-of-type(2) {
+    position: absolute;
+    top: 21px;
+    left: 94px;
+}
+
+.box div:nth-of-type(18)>span:nth-of-type(3) {
+    position: absolute;
+    top: 108px;
+    left: 42px;
+}
+
+.box div:nth-of-type(18)>span:nth-of-type(4) {
+    position: absolute;
+    top: 65px;
+    left: 42px;
+}
+
+.box div:nth-of-type(18)>span:nth-of-type(5) {
+    position: absolute;
+    top: 65px;
+    left: 94px;
+}
+
+.box div:nth-of-type(18)>span:nth-of-type(6) {
+    position: absolute;
+    top: 108px;
+    left: 94px;
+}
