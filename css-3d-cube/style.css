@@ -1817,3 +1817,8 @@ body {
     top: 108px;
     left: 94px;
 }
+
+/* Fix Chromium/ANGLE D3D11 GPU compositing overdraw flash on front heart faces */
+.box > div:nth-child(6n + 1) {
+    outline: 1px solid transparent;
+}
